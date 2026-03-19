@@ -1,0 +1,30 @@
+# Maven build output
+target/
+*.class
+
+# Spring Boot jar
+*.jar
+*.war
+
+# Maven wrapper logs
+.mvn/
+mvnw.cmd
+
+# Environment / secrets
+application-prod.properties
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
